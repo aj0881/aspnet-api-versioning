@@ -5,7 +5,7 @@ namespace Asp.Versioning.ApiExplorer;
 using Microsoft.AspNetCore.Mvc.Abstractions;
 using Microsoft.AspNetCore.Mvc.Infrastructure;
 
-internal class TestActionDescriptorCollectionProvider : IActionDescriptorCollectionProvider
+internal sealed class TestActionDescriptorCollectionProvider : IActionDescriptorCollectionProvider
 {
     private readonly Lazy<ActionDescriptorCollection> collection = new( CreateActionDescriptors );
 
