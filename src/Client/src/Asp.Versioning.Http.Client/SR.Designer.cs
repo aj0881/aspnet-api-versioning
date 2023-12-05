@@ -62,6 +62,15 @@ namespace Asp.Versioning.Http {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to The value cannot be an empty string..
+        /// </summary>
+        internal static string Argument_EmptyString {
+            get {
+                return ResourceManager.GetString("Argument_EmptyString", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to At least one IApiVersionWriter must be specified..
         /// </summary>
         internal static string ZeroApiVersionWriters {
